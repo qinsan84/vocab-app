@@ -1,0 +1,19 @@
+{
+  "name": "极简沉浸式英文阅读辅助",
+  "short_name": "沉浸阅读",
+  "description": "适配 iPad 的英文阅读、翻译与生词本 PWA。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f8f7f2",
+  "theme_color": "#f8f7f2",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
